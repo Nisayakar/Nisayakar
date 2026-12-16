@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56">
+<style>.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<rect width="840" height="56" rx="12" fill="#04110a"/>
+<rect x="0.5" y="0.5" width="839" height="55" rx="12" fill="none" stroke="#1a4d2e"/>
+<rect x="28" y="22" width="10" height="10" fill="#3fb950"/>
+<text x="48" y="32" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="15" font-weight="700" fill="#e6edf3">stack</text>
+<text x="106" y="32" font-family="'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace" font-size="13" fill="#3fb950" opacity=".75">ls ~/stack | wc -l   <tspan fill="#7ee787">11</tspan><tspan class="cur"> ▌</tspan></text>
+</svg>
